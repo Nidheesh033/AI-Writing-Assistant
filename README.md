@@ -46,7 +46,7 @@ AI-Writing-Assistant/
 
 1. Clone the repository:
 
-   git clone https://github.com/YOUR-USERNAME/AI-Writing-Assistant.git
+   git clone https://github.com/Nidheesh033/AI-Writing-Assistant.git
 
 2. Navigate into the project:
 
